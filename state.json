@@ -209,9 +209,9 @@
     "1165088"
   ],
   "daily": {
-    "date": "2026-12-31",
-    "alerts": 3,
-    "priority": 1,
-    "drafts": 3
+    "date": "2027-01-01",
+    "alerts": 0,
+    "priority": 0,
+    "drafts": 0
   }
 }
